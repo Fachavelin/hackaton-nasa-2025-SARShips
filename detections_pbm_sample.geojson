@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #01",
+        "kind": "Carguero",
+        "size_m": 150,
+        "score": 0.98
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.61067,
+          -0.9005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #02",
+        "kind": "Pesquero",
+        "size_m": 42,
+        "score": 0.87
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60697,
+          -0.9043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #03",
+        "kind": "Petrolero",
+        "size_m": 250,
+        "score": 0.93
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60837000000001,
+          -0.899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #04",
+        "kind": "Remolcador",
+        "size_m": 30,
+        "score": 0.75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.61227000000001,
+          -0.9051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #05",
+        "kind": "Patrullero",
+        "size_m": 35,
+        "score": 0.82
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60557,
+          -0.9013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #06",
+        "kind": "Portacontenedores",
+        "size_m": 210,
+        "score": 0.91
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.61017000000001,
+          -0.9065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #07",
+        "kind": "Ferry",
+        "size_m": 70,
+        "score": 0.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.61337,
+          -0.902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #08",
+        "kind": "Yate",
+        "size_m": 25,
+        "score": 0.69
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60667000000001,
+          -0.8975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #09",
+        "kind": "Pesquero industrial",
+        "size_m": 85,
+        "score": 0.84
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60877,
+          -0.9059999999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Buque #10",
+        "kind": "Abastecimiento",
+        "size_m": 60,
+        "score": 0.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.61197,
+          -0.9007
+        ]
+      }
+    }
+  ]
+}
